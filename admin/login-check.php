@@ -9,6 +9,7 @@ if(!isset($_SESSION['user-admin'])) //If user session is not set
 
     $_SESSION['no-login-message'] = "<div class='error'>Please login to access Admin Panel</div>";
     header('location:'.SITEURL.'login.php');
+    exit;
 }
 
 
